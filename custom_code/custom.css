@@ -1,0 +1,71 @@
+/* qgis2web custom CSS. Loaded after the generated map styles. */
+/* ==================================
+   FEATURE INFORMATION PANEL
+================================== */
+
+#feature-details[hidden] {
+    display: none !important;
+}
+
+#feature-details {
+    display: block;
+    animation: slideIn .25s ease;
+}
+
+.feature-placeholder[hidden] {
+    display: none !important;
+}
+
+.selected-label {
+    display: inline-block;
+    padding: 6px 10px;
+    background: #EAF1ED;
+    color: #24564B;
+    border-radius: 4px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#feature-title {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #173B36;
+}
+
+.attribute-row {
+    padding: 12px 0;
+    border-bottom: 1px solid #E4EAE6;
+}
+
+.attribute-key {
+    color: #82918A;
+    font-size: 10px;
+    margin-bottom: 6px;
+}
+
+.attribute-value {
+    color: #293B35;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Sembunyikan popup bawaan karena
+   informasi ditampilkan di sidebar */
+
+.ol-popup {
+    display: none !important;
+}
